@@ -1,0 +1,29 @@
+{
+    "DCPKNI_orarend":{
+        "ora": [
+            {
+                "targy": "Webprogramozás alapjai",
+                "idopont": {
+                    "nap": "szombat",
+                    "tol": "09.30",
+                    "ig": "13.00"
+                },
+                "helyszin": "Inf/124",
+                "oktato": "Dr. Dr BL",
+                "szak": "PTI BSc"
+            },   
+        "ora": [
+            {
+                "targy": "Webprogramozás alapjai",
+                "idopont": {
+                    "nap": "szombat",
+                    "tol": "09.30",
+                    "ig": "13.00"
+                },
+                "helyszin": "Inf/124",
+                "oktato": "Dr. Dr BL",
+                "szak": "PTI BSc"
+            }
+        ]       
+    }
+}
