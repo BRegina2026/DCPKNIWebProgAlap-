@@ -1,0 +1,60 @@
+{
+  "NEPTUNKOD_orarend":{
+  
+  "ora": [
+    {
+      "targy": "Informatika logikai alapjai",
+      "idopont": {
+        "nap": "szombat",
+        "tol": "11.30",
+        "ig": "16.30"
+        
+      },
+      "helyszin": "Inf/124",
+      "oktato": "Dr. BL",
+      "szak": "PTI BSc",
+      "tipus": "gyakorlat"
+    },
+    {
+      "targy": "Programozás alapjai",
+      "idopont": {
+        "nap": "szombat",
+        "tol": "09.30",
+        "ig": "13.00"
+      },
+      "helyszin": "Inf/124",
+      "oktato": "Dr. GD",
+      "szak": "PTI BSc",
+      "tipus": "gyakorlat"
+    },
+    {
+      "targy": "Számítógép Architektúrák",
+      "idopont": {
+        "nap": "péntek",
+        "tol": "13.30",
+        "ig": "17.30"
+      },
+      "helyszin": "Inf/124",
+      "oktato": "Dr. BL",
+      "szak": "PTI BSc",
+      "tipus": "gyakorlat"
+    }
+
+  ],
+  "cim":
+  {
+    "iranyitoszam": 3980,
+    "varos": "Sátoraljaújhely",
+    "utca" : "Bercsényi utca 5.1/28"
+  },
+
+  "telefonszam":
+  [
+    {
+      "tipus": "Mobil",
+      "szam" : "0670-358-8550"
+    }
+  ]
+  
+}
+}
